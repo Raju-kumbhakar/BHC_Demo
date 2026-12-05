@@ -18,7 +18,7 @@ const About = () => (
         <Reveal delay={0.1}><Card title="Our Mission">{/* TODO: confirm mission statement */}To deliver practical, engaging training that turns potential into performance for students, educators and professionals.</Card></Reveal>
       </div>
     </Section>
-    <Section dark title="Our Training Philosophy" intro="There is a huge difference between believing you can do something and experiencing that you did it. We create safe conditions to attempt, practise and receive honest feedback, so capability becomes personal evidence.">
+    <Section dark title="Our Training Mantra" intro="There is a huge difference between believing you can do something and experiencing that you did it. We create safe conditions to attempt, practise and receive honest feedback, so capability becomes personal evidence.">
       <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
         {craft.map(([t, d], n) => (
           <Reveal key={t} delay={n * 0.08}>
