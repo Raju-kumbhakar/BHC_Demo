@@ -31,7 +31,7 @@ const Header = () => {
       {/* Original width (max-w-6xl) */}
       <div
         className={`glass max-w-6xl mx-auto ${
-          open ? "rounded-3xl overflow-hidden bg-white/90" : "rounded-full"
+          open ? "rounded-3xl overflow-hidden bg-white" : "rounded-full"
         }`}
       >
         <div className="h-[4.25rem] px-3 md:px-4 flex items-center gap-3 xl:gap-4">
