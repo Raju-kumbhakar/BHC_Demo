@@ -36,3 +36,9 @@ body { font-family: var(--font-sans); color: var(--color-navy); background: var(
 .gold-text { background: linear-gradient(90deg, #f1bd37, #f8d874); -webkit-background-clip: text; background-clip: text; color: transparent; }
 :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; border-radius: 6px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Expandable programme categories (Corporate / Educator / Individual solutions): alternating navy and purple gradients */
+.acc { border: 1px solid rgba(241,189,55,.22); box-shadow: 0 10px 28px rgba(16,31,86,.22), inset 0 1px 0 rgba(255,255,255,.12); color: var(--color-ivory); }
+.acc-blue { background: linear-gradient(135deg, #101f56 0%, #1c3180 100%); }
+.acc-purple { background: linear-gradient(135deg, #39234f 0%, #5b2e86 100%); }
+.acc-body { background: rgba(8, 14, 40, .32); }

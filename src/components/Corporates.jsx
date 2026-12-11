@@ -13,7 +13,8 @@ const Corporates = () => {
         <div className="navy-band max-w-6xl mx-auto rounded-[2rem] shadow-2xl shadow-navy/30">
           <div className="px-8 md:px-14 py-14">
             <p className="text-gold text-sm font-semibold tracking-widest">FOR CORPORATES</p>
-            <h1 className="font-serif text-3xl md:text-5xl font-extrabold mt-3 leading-tight">Developing people. <span className="gold-text">Strengthening teams.</span></h1>
+            <h1 className="font-serif text-3xl md:text-5xl font-extrabold mt-3 leading-tight">Enhancing Capabilities.<br /><span className="gold-text">Elevating Performance.</span></h1>
+            <p className="mt-4 max-w-3xl text-ivory/90 text-lg leading-relaxed">Empowering professionals, strengthening leadership and driving organisational excellence across every career stage.</p>
           </div>
         </div>
       </section>

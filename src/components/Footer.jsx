@@ -4,7 +4,7 @@ import { FaPhone, FaEnvelope, FaGlobe, FaLocationDot, FaWhatsapp } from "react-i
 import { Logo, Tri } from "./Shared";
 import { CONTACT } from "../Data";
 
-export const navLinks = [["Home", "/"], ["About Us", "/about"], ["Programmes", "/programmes"], ["For Institutions", "/institutions"], ["For Corporates", "/corporates"], ["Contact Us", "/contact"]];
+export const navLinks = [["Home", "/"], ["About Us", "/about"], ["Programmes", "/programmes"], ["For Institutions", "/institutions"], ["For Corporates", "/corporates"], ["For Individuals", "/individuals"], ["Contact Us", "/contact"]];
 const ico = "w-8 h-8 shrink-0 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs";
 const heading = "font-serif text-base font-bold text-gold mb-4 flex items-center gap-2 after:content-[''] after:w-6 after:h-0.5 after:rounded-full after:bg-gold";
 

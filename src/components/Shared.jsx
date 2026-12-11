@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
+import { FaBriefcase, FaUsers, FaArrowTrendUp, FaGraduationCap, FaChalkboardUser, FaMicrophoneLines, FaComments, FaPersonArrowUpFromLine, FaPersonRays, FaChild, FaUser, FaUserTie, FaHouse, FaRocket, FaHeart, FaLaptop, FaBullseye, FaCalendarDays, FaBolt, FaRepeat, FaGear } from "react-icons/fa6";
 
 /* ---------- Brand ---------- */
 // The supplied circular BHC logo, used unaltered (only cropped to the circle).
@@ -23,6 +24,28 @@ export const PhotoTile = ({ src, alt, className = "", priority = false, pos = "c
     <Logo alt="Bhavi Craft" className="absolute left-3 top-3 h-12 w-12 shadow-md" />
   </div>
 );
+
+// Icon registry: Data.jsx refers to icons by name so it stays free of React imports.
+export const ICONS = {
+  briefcase: FaBriefcase, users: FaUsers, trend: FaArrowTrendUp, cap: FaGraduationCap, presenter: FaChalkboardUser, mic: FaMicrophoneLines,
+  chat: FaComments, personality: FaPersonArrowUpFromLine, individual: FaPersonRays, child: FaChild, user: FaUser, tie: FaUserTie,
+  home: FaHouse, rocket: FaRocket, heart: FaHeart, laptop: FaLaptop, target: FaBullseye, calendar: FaCalendarDays, bolt: FaBolt, repeat: FaRepeat, gear: FaGear,
+};
+
+// Same footprint as PhotoTile (same navy-to-eggplant gradient, gold icon, original logo in the same corner) for verticals without a photograph.
+export const IconTile = ({ icon, alt, className = "" }) => {
+  const Icon = ICONS[icon] || FaPersonRays;
+  return (
+    <div role="img" aria-label={alt} className={`relative overflow-hidden bg-gradient-to-br from-navy to-eggplant flex items-center justify-center ${className}`}>
+      <Icon className="w-16 h-16 md:w-20 md:h-20 text-gold" aria-hidden="true" />
+      <Logo alt="Bhavi Craft" className="absolute left-3 top-3 h-12 w-12 shadow-md" />
+    </div>
+  );
+};
+
+// Photo when the programme has one, otherwise the icon tile.
+export const ProgrammeVisual = ({ p, className = "", priority = false, pos = "center" }) =>
+  p.image ? <PhotoTile src={p.image} alt={p.alt} className={className} priority={priority} pos={pos} /> : <IconTile icon={p.icon} alt={p.alt} className={className} />;
 
 /* ---------- Motion helpers ---------- */
 export const usePrefersReducedMotion = () => {

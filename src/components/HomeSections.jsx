@@ -73,18 +73,21 @@ export const Craft = () => {
   const [ref, n] = useSequence(6, 1000);
   return (
     <Section dark id="craft" title="The CRAFT Framework" intro="The working mantra behind every Bhavi Craft session. Our five-stage Development Mantra turns hesitation into capability, and capability into action.">
-      <ol ref={ref} className="flex flex-col lg:flex-row lg:items-stretch gap-2 lg:gap-1 text-gold">
+      <ol ref={ref} className="flex flex-col lg:flex-row lg:items-stretch gap-2 lg:gap-1">
         {craft.map(([l, word, label, action, head, desc, quote], k) => (
           <React.Fragment key={l}>
             <li className={`flex-1 flex flex-col items-center text-center px-2 ${seq(n > k)}`}>
               <Hex letter={l} />
-              <h3 className="font-serif text-2xl font-bold mt-3">{word}</h3>
-              <p className="text-xs uppercase tracking-widest mt-1">{label} · {action}</p>
-              <p className="font-semibold mt-4">{head}</p>
-              <p className="text-sm mt-2 leading-relaxed">{desc}</p>
-              <p className="text-sm italic mt-3 font-serif">“{quote}”</p>
+              {/* Colour hierarchy: gold = stage name, action and quote; ivory = label, headline and description. */}
+              <h3 className="font-serif text-2xl font-bold mt-3 text-gold">{word}</h3>
+              <p className="text-sm font-semibold uppercase tracking-widest mt-2 text-ivory">{label}</p>
+              <p className="font-semibold mt-2 text-gold">{action}</p>
+              <hr className="w-full border-0 h-px bg-gold/60 my-4" aria-hidden="true" />
+              <p className="font-semibold text-ivory">{head}</p>
+              <p className="text-sm mt-2 leading-relaxed text-ivory/90">{desc}</p>
+              <p className="text-sm italic mt-3 font-serif text-gold">“{quote}”</p>
             </li>
-            {k < 4 && <li aria-hidden="true" className={`self-center py-2 lg:pt-8 lg:self-start ${seq(n > k + 1)}`}><FaArrowRight className="hidden lg:block" /><FaArrowDown className="lg:hidden" /></li>}
+            {k < 4 && <li aria-hidden="true" className={`self-center py-2 lg:pt-8 lg:self-start text-gold ${seq(n > k + 1)}`}><FaArrowRight className="hidden lg:block" /><FaArrowDown className="lg:hidden" /></li>}
           </React.Fragment>
         ))}
       </ol>

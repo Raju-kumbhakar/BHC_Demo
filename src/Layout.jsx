@@ -30,8 +30,8 @@ const Header = () => {
     <header className="sticky top-2 md:top-3 z-50 px-3 md:px-6">
       {/* Original width (max-w-6xl) */}
       <div
-        className={`max-w-6xl mx-auto backdrop-blur-[40px] bg-white/[0.97] border border-white/70 shadow-lg ${
-          open ? "rounded-3xl overflow-hidden" : "rounded-full"
+        className={`glass max-w-6xl mx-auto ${
+          open ? "rounded-3xl overflow-hidden bg-white/90" : "rounded-full"
         }`}
       >
         <div className="h-[4.25rem] px-3 md:px-4 flex items-center gap-3 xl:gap-4">
@@ -40,7 +40,7 @@ const Header = () => {
             <Logo className="h-11 w-11 shadow-md" />
             <span className="hidden sm:flex flex-col justify-center leading-none whitespace-nowrap">
               <span className="font-serif text-[19px] font-bold">Bhavi Craft</span>
-              <span className="hidden xl:block font-sans text-[8.5px] tracking-[0.1em] text-eggplant font-semibold mt-1">
+              <span className="hidden 2xl:block font-sans text-[8.5px] tracking-[0.1em] text-eggplant font-semibold mt-1">
                 SKILLING ▴ DEVELOPING ▴ TRANSFORMING
               </span>
             </span>
@@ -48,7 +48,7 @@ const Header = () => {
 
           {/* Links (centre): smaller text and gaps so everything fits inside the pill */}
           <nav
-            className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-4 text-sm font-medium"
+            className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-3 2xl:gap-4 text-sm font-medium"
             aria-label="Main"
           >
             {navLinks.map(([label, href]) =>

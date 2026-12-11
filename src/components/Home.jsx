@@ -1,5 +1,5 @@
 import React from "react";
-import { Btn, Section, CtaBand, Reveal, PhotoTile, Tri, usePageMeta } from "./Shared";
+import { Btn, Section, CtaBand, Reveal, ProgrammeVisual, Tri, usePageMeta } from "./Shared";
 import HeroCarousel from "./HeroCarousel";
 import { Pillars, Mantra, Craft, Methodology, WhyUs } from "./HomeSections";
 import { programmes } from "../Data";
@@ -25,11 +25,11 @@ const Home = () => {
       <Pillars />
 
       <Section title="Our Training & Development Verticals" intro="Purposefully designed training interventions, aligned with institutional aspirations, organisational objectives and evolving professional demands.">
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
           {programmes.map((p, n) => (
             <Reveal key={p.slug} delay={n * 0.08} className="h-full">
               <article className="card-dark rounded-3xl overflow-hidden h-full flex flex-col">
-                <PhotoTile src={p.image} alt={p.alt} className="aspect-[16/10]" pos={p.slug === "ttt" ? "center 30%" : "center"} />
+                <ProgrammeVisual p={p} className="aspect-[16/10]" pos={p.slug === "ttt" ? "center 30%" : "center"} />
                 <div className="p-6 flex flex-col flex-1">
                   <h3 className="font-serif text-xl font-bold"><span className="text-gold/70 mr-2">{n + 1}.</span>{p.title}</h3>
                   <p className="text-ivory/80 text-xs mt-2 tracking-wide">{p.audience}</p>
